@@ -10,6 +10,8 @@ Build instructions for PPA:
   * use `debuild -S -k'...'` to build the package with appropriate PPA key
   * use `dput ppa:plt/racket racket_X.Y+ppaZ-XX~release_source.changes` to upload PPA
   * repeat build for each Ubuntu release that's supported (e.g., change changelog version from `xenial1` to `trusty1`, etc.) as needed
+  * ensure Launchpad builds the PPA correctly (you should get e-mail confirmation)
+  * test builds
   * push changes to racket-ppa repo
 
 Note on naming:
