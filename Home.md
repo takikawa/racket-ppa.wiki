@@ -4,7 +4,7 @@ Build instructions for PPA:
   * follow steps in README.source for upstream branch
   * merge upstream branch into ppa branch (instead of dfsg, etc)
   * adjust ppa branch as needed (like deleting non-free files, etc)
-  * tag ppa branch with version (e.g., `7.3+ppa1`)
+  * tag ppa branch with version (e.g., `upstream/7.3+ppa1`)
   * adjust debian/changelog and anything else as required for PPA
   * use `./debian/rules get-orig-source` as written below for tarball
   * use `debuild -S -k'...'` to build the package with appropriate PPA key
