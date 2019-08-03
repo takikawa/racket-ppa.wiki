@@ -13,6 +13,7 @@ Build instructions for PPA:
   * ensure Launchpad builds the PPA correctly (you should get e-mail confirmation)
   * test builds
   * push changes to racket-ppa repo
+  * contribute any relevant significant packaging changes to upstream Debian
 
 Note on naming:
 
