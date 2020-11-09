@@ -2,6 +2,14 @@ Build instructions for PPA:
 
   * merge upstream (Debian) master into PPA master
   * follow steps in README.source for upstream branch
+   - git checkout upstream
+   - (we skip merging the history as merging Debian upstream commits will get this eventually)
+   - git clean -fxd
+   - git ls-files -z | xargs -0 rm -f
+   - tar --strip-components=1 -zxf $tarball
+   - git add -A (note may need to delete nested `.git` folders in submods)
+   - git commit -m 'Importing '`basename $tarball`
+   - (I usually skip the pristine-tar step)
   * merge upstream branch into ppa branch (instead of dfsg, etc)
   * adjust ppa branch as needed (like deleting non-free files, etc)
   * tag ppa branch with version (e.g., `upstream/7.3+ppa1`)
